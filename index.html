@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tra cứu Phác đồ Điều trị ARV - QĐ 5968/QĐ-BYT</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #0b1120;
+      color: #f1f5f9;
+      -webkit-tap-highlight-color: transparent;
+    }
+    /* Custom scrollbar tối giản */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0f172a;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #334155;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #475569;
+    }
+  </style>
+</head>
+<body class="min-h-screen antialiased selection:bg-sky-500/30 selection:text-sky-200">
+  <!-- Thanh điều hướng cố định trên cùng -->
+  <nav class="sticky top-0 z-40 border-b border-slate-800/90 bg-slate-950/90 backdrop-blur-md">
+    <div class="mx-auto flex max-w-4xl items-center justify-between gap-3 px-4 py-3">
+      <div class="flex items-center gap-2.5">
+        <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-sky-500/15 text-sky-400 ring-1 ring-sky-500/30">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2v20M2 12h20" />
+          </svg>
+        </div>
+        <div>
+          <div class="text-sm font-bold tracking-tight text-slate-100 sm:text-base">ARV Lâm Sàng • QĐ 5968/QĐ-BYT</div>
+          <div class="text-[11px] text-slate-400">Hướng dẫn Điều trị &amp; Chăm sóc HIV/AIDS - Bộ Y tế</div>
+        </div>
+      </div>
+
+      <!-- Nút chia sẻ link trang -->
+      <button
+        id="shareLinkBtn"
+        type="button"
+        class="inline-flex shrink-0 items-center gap-1.5 rounded-xl border border-slate-700 bg-slate-800/90 px-3 py-2 text-xs font-semibold text-slate-200 transition hover:border-sky-500/50 hover:bg-slate-800 hover:text-sky-300 active:scale-95"
+        title="Sao chép liên kết trang này để gửi cho đồng nghiệp"
+      >
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5 text-sky-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="18" cy="5" r="3"></circle>
+          <circle cx="6" cy="12" r="3"></circle>
+          <circle cx="18" cy="19" r="3"></circle>
+          <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+          <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+        </svg>
+        <span id="shareLinkText">Chia sẻ link</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Nội dung chính -->
+  <main class="mx-auto max-w-4xl px-4 pb-16 pt-5">
+    <!-- 1. Header & Cảnh báo y khoa -->
+    <header class="mb-5 rounded-2xl border border-slate-800 bg-slate-900/90 p-4 shadow-lg sm:p-6">
+      <div class="mb-2 inline-flex items-center gap-1.5 rounded-full bg-sky-500/10 px-3 py-1 text-xs font-semibold text-sky-400 ring-1 ring-sky-500/25">
+        <span>Chuẩn Bộ Y tế Việt Nam</span>
+        <span>•</span>
+        <span>QĐ 5968/QĐ-BYT</span>
+      </div>
+      <h1 class="text-xl font-extrabold tracking-tight text-white sm:text-2xl">
+        Tra cứu Phác đồ Điều trị ARV - QĐ 5968/QĐ-BYT
+      </h1>
+      <p class="mt-1.5 text-xs leading-relaxed text-slate-400 sm:text-sm">
+        Căn cứ <strong class="text-slate-200">Quyết định số 5968/QĐ-BYT ngày 31/12/2021</strong> của Bộ trưởng Bộ Y tế về việc ban hành <em>Hướng dẫn Điều trị và Chăm sóc HIV/AIDS</em>.
+      </p>
+
+      <!-- Hộp lưu ý -->
+      <div class="mt-4 rounded-xl border-l-4 border-amber-400 bg-amber-500/10 p-3.5 text-xs leading-relaxed text-amber-100 sm:text-sm">
+        <span class="font-bold text-amber-300">Lưu ý chuyên môn:</span> Tài liệu tham khảo lâm sàng dành cho nhân viên y tế, không thay thế chỉ định trực tiếp của bác sĩ chuyên khoa. Cần đánh giá tuân thủ điều trị và theo dõi tải lượng HIV định kỳ.
+      </div>
+
+      <!-- Hộp cảnh báo đỏ -->
+      <div class="mt-3 rounded-xl border-l-4 border-rose-500 bg-rose-500/15 p-3.5 text-xs leading-relaxed text-rose-100 sm:text-sm">
+        <span class="font-bold text-rose-300">Cảnh báo thất bại điều trị:</span> Nếu tải lượng HIV <strong class="text-white">&ge; 1.000 bản sao/ml</strong> sau ít nhất 6 tháng điều trị ARV (đã tư vấn tăng cường tuân thủ tốt 3 tháng), cần xét nghiệm tải lượng HIV lần 2 để khẳng định thất bại về vi rút học và chuyển phác đồ bậc 2.
+      </div>
+    </header>
+
+    <!-- 2. Công cụ Tra cứu nhanh tương tác -->
+    <section class="mb-6 rounded-2xl border border-slate-800 bg-slate-900/95 p-4 shadow-lg sm:p-6" aria-label="Công cụ tra cứu nhanh tình huống">
+      <div class="mb-3 flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <h2 class="text-base font-bold text-white sm:text-lg">Tra cứu nhanh theo tình huống lâm sàng</h2>
+          <p class="text-xs text-slate-400">Chọn tình huống để xem ngay phác đồ chuẩn &amp; sao chép vào hồ sơ bệnh án</p>
+        </div>
+      </div>
+
+      <!-- Các nút tình huống -->
+      <div id="scenarioButtons" class="mb-4 flex flex-wrap gap-2">
+        <button type="button" data-key="bac1" class="scenario-btn active rounded-xl border border-sky-400 bg-sky-500 px-3.5 py-2.5 text-left text-xs font-bold text-slate-950 shadow-sm transition sm:text-sm">
+          1. Khởi trị Bậc 1
+        </button>
+        <button type="button" data-key="lao" class="scenario-btn rounded-xl border border-slate-700 bg-slate-800/80 px-3.5 py-2.5 text-left text-xs font-medium text-slate-200 transition hover:border-sky-500/50 sm:text-sm">
+          2. Đồng nhiễm Lao (TB/HIV)
+        </button>
+        <button type="button" data-key="mang_thai" class="scenario-btn rounded-xl border border-slate-700 bg-slate-800/80 px-3.5 py-2.5 text-left text-xs font-medium text-slate-200 transition hover:border-sky-500/50 sm:text-sm">
+          3. Phụ nữ mang thai
+        </button>
+        <button type="button" data-key="than_hbv" class="scenario-btn rounded-xl border border-slate-700 bg-slate-800/80 px-3.5 py-2.5 text-left text-xs font-medium text-slate-200 transition hover:border-sky-500/50 sm:text-sm">
+          4. Suy thận / Viêm gan B
+        </button>
+        <button type="button" data-key="bac2" class="scenario-btn rounded-xl border border-slate-700 bg-slate-800/80 px-3.5 py-2.5 text-left text-xs font-medium text-slate-200 transition hover:border-sky-500/50 sm:text-sm">
+          5. Thất bại Bậc 1 &rarr; Bậc 2
+        </button>
+        <button type="button" data-key="bac3" class="scenario-btn rounded-xl border border-slate-700 bg-slate-800/80 px-3.5 py-2.5 text-left text-xs font-medium text-slate-200 transition hover:border-sky-500/50 sm:text-sm">
+          6. Thất bại Bậc 2 &rarr; Bậc 3
+        </button>
+        <button type="button" data-key="pep" class="scenario-btn rounded-xl border border-slate-700 bg-slate-800/80 px-3.5 py-2.5 text-left text-xs font-medium text-slate-200 transition hover:border-sky-500/50 sm:text-sm">
+          7. Dự phòng PEP &amp; Cửa sổ
+        </button>
+      </div>
+
+      <!-- Khung hiển thị kết quả tình huống -->
+      <div class="rounded-xl border border-slate-700/80 bg-slate-950/90 p-4 sm:p-5">
+        <div class="mb-3 flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3">
+          <div>
+            <span id="scenarioBadge" class="inline-block rounded-md bg-emerald-500/15 px-2 py-0.5 text-[11px] font-semibold text-emerald-400">Ưu tiên hàng đầu</span>
+            <h3 id="scenarioTitle" class="mt-1 text-sm font-bold text-sky-300 sm:text-base"></h3>
+          </div>
+          <button
+            id="copyRegimenBtn"
+            type="button"
+            class="inline-flex items-center gap-1.5 rounded-xl bg-emerald-500 px-3.5 py-2 text-xs font-bold text-slate-950 shadow transition hover:bg-emerald-400 active:scale-95 sm:text-sm"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+            <span id="copyRegimenText">Sao chép phác đồ</span>
+          </button>
+        </div>
+        <div id="scenarioContent" class="space-y-2.5 text-xs leading-relaxed text-slate-200 sm:text-sm"></div>
+      </div>
+    </section>
+
+    <!-- 3. Thanh tìm kiếm / lọc từ khóa nhanh -->
+    <div class="mb-5">
+      <div class="relative">
+        <span class="pointer-events-none absolute inset-y-0 left-3.5 flex items-center text-slate-400">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </span>
+        <input
+          id="searchInput"
+          type="search"
+          placeholder="Tìm nhanh thuốc, liều lượng, tình huống (vd: DTG, Rifampicin, eGFR, LPV/r, PEP, 1000)..."
+          class="w-full rounded-2xl border border-slate-700 bg-slate-900 py-3 pl-10 pr-20 text-xs text-slate-100 placeholder-slate-400 shadow-sm outline-none transition focus:border-sky-500 focus:ring-2 focus:ring-sky-500/20 sm:text-sm"
+        />
+        <button
+          id="clearSearchBtn"
+          type="button"
+          class="hidden absolute inset-y-1.5 right-2 rounded-xl bg-slate-800 px-3 text-xs font-semibold text-slate-300 hover:bg-slate-700"
+        >
+          Xóa
+        </button>
+      </div>
+      <div id="searchStatus" class="mt-2 hidden text-xs text-slate-400"></div>
+    </div>
+
+    <!-- Danh sách các mục nội dung chi tiết -->
+    <div id="sectionsContainer" class="space-y-5">
+      <!-- MỤC 1 -->
+      <article class="searchable-card rounded-2xl border border-slate-800 bg-slate-900/90 p-4 shadow-md sm:p-6">
+        <div class="mb-3 flex items-center gap-2.5">
+          <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-sky-500/15 text-xs font-extrabold text-sky-400">1</span>
+          <h2 class="text-base font-bold text-white sm:text-lg">Nguyên tắc &amp; Xét nghiệm trước khởi trị ARV (QĐ 5968/QĐ-BYT)</h2>
+        </div>
+
+        <div class="space-y-3 text-xs leading-relaxed text-slate-300 sm:text-sm">
+          <div class="rounded-xl border border-slate-800 bg-slate-950/60 p-3.5">
+            <p class="font-semibold text-sky-300">Nguyên tắc điều trị ngay (Test &amp; Treat):</p>
+            <p class="mt-1">Điều trị ARV ngay cho tất cả người nhiễm HIV sau khi có kết quả xét nghiệm khẳng định nhiễm HIV dương tính, <strong class="text-white">không phụ thuộc số lượng tế bào CD4 và giai đoạn lâm sàng</strong> (trừ trường hợp cần trì hoãn ngắn do lao màng não hoặc viêm màng não do nấm Cryptococcus).</p>
+          </div>
+
+          <div>
+            <h3 class="mb-1.5 font-bold text-slate-100">Xét nghiệm &amp; Đánh giá trước khi bắt đầu ARV:</h3>
+            <ul class="list-disc space-y-1.5 pl-5">
+              <li><strong class="text-white">Khẳng định HIV:</strong> Kết quả xét nghiệm khẳng định HIV dương tính theo quy định của Bộ Y tế (3 test nhanh khác nguyên lý/sinh phẩm hoặc sinh phẩm ELISA/Ag-Ab theo chiến lược xét nghiệm).</li>
+              <li><strong class="text-white">Xét nghiệm nền tảng:</strong> Đếm tế bào <strong class="text-sky-300">CD4</strong>, <strong class="text-sky-300">Tải lượng HIV</strong> (nếu có điều kiện — <em>không trì hoãn khởi trị ARV để chờ kết quả CD4 hoặc tải lượng HIV</em>).</li>
+              <li><strong class="text-white">Chức năng cơ quan &amp; Đồng nhiễm:</strong>
+                <ul class="mt-1 list-circle space-y-1 pl-5 text-slate-300">
+                  <li><strong>Creatinin huyết thanh &amp; tính eGFR</strong> (bắt buộc trước khi dùng TDF).</li>
+                  <li><strong>Men gan ALT/AST</strong>, <strong>HBsAg</strong> (viêm gan B), <strong>Anti-HCV</strong> (viêm gan C).</li>
+                  <li><strong>Công thức máu (Hb, bạch cầu):</strong> Bắt buộc nếu dự kiến dùng phác đồ có AZT.</li>
+                  <li><strong>Test thai:</strong> Cho phụ nữ trong độ tuổi sinh đẻ.</li>
+                </ul>
+              </li>
+              <li><strong class="text-white">Sàng lọc bệnh lao (4 triệu chứng):</strong> Hỏi sàng lọc <em>ho, sốt, sụt cân, ra mồ hôi đêm</em> ở mỗi lần khám. Nếu không có cả 4 triệu chứng &rarr; chỉ định điều trị lao tiềm ẩn (TPT) sau khi loại trừ chống chỉ định; nếu có &ge; 1 triệu chứng &rarr; làm Xpert MTB/RIF, X-quang phổi để chẩn đoán/loại trừ lao hoạt động.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <!-- MỤC 2 -->
+      <article class="searchable-card rounded-2xl border border-slate-800 bg-slate-900/90 p-4 shadow-md sm:p-6">
+        <div class="mb-3 flex items-center gap-2.5">
+          <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-sky-500/15 text-xs font-extrabold text-sky-400">2</span>
+          <h2 class="text-base font-bold text-white sm:text-lg">Chi tiết Phác đồ Bậc 1 &amp; Xử trí tình huống đặc biệt</h2>
+        </div>
+
+        <div class="space-y-4 text-xs leading-relaxed text-slate-300 sm:text-sm">
+          <!-- Bậc 1 người lớn -->
+          <div class="rounded-xl border border-emerald-500/25 bg-emerald-500/5 p-3.5">
+            <h3 class="font-bold text-emerald-300">A. Người lớn &amp; Vị thành niên (&ge; 10 tuổi và cân nặng &ge; 30 kg)</h3>
+            <ul class="mt-2 list-disc space-y-1.5 pl-5">
+              <li>
+                <strong class="text-white">Phác đồ ưu tiên:</strong> <span class="rounded bg-emerald-500/20 px-1.5 py-0.5 font-mono font-bold text-emerald-300">TDF (300mg) + 3TC (300mg) + DTG (50mg)</span>
+                <br />Cách dùng: 1 viên phối hợp (TLD) x 1 lần/ngày, uống lúc đói hoặc no đều được. <em>Lưu ý tương tác hấp thu:</em> Không uống cùng lúc với thuốc kháng acid chứa Nhôm/Magie, chế phẩm bổ sung Sắt, Canxi hoặc đa vi chất chứa cation hóa trị 2 — uống DTG cách ít nhất <strong>2 giờ trước</strong> hoặc <strong>6 giờ sau</strong> các thuốc này.
+              </li>
+              <li>
+                <strong class="text-white">Phác đồ thay thế:</strong>
+                <ul class="mt-1 list-disc space-y-1 pl-5">
+                  <li><strong class="text-slate-100">TDF + 3TC + EFV 400mg:</strong> 1 viên/ngày, uống buổi tối trước khi đi ngủ lúc đói.</li>
+                  <li><strong class="text-slate-100">ABC + 3TC + DTG:</strong> Khi chống chỉ định TDF (suy thận eGFR &lt; 50 ml/phút hoặc loãng xương nặng).</li>
+                  <li><strong class="text-slate-100">AZT + 3TC + DTG:</strong> Khi chống chỉ định TDF và không sẵn có ABC (cần theo dõi Hb chặt chẽ).</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Đồng nhiễm Lao -->
+          <div class="rounded-xl border border-slate-800 bg-slate-950/60 p-3.5">
+            <h3 class="font-bold text-sky-300">B. Đồng nhiễm Lao (TB/HIV) đang dùng Rifampicin</h3>
+            <ul class="mt-2 list-disc space-y-1.5 pl-5">
+              <li><strong class="text-white">Phác đồ ưu tiên:</strong> <span class="font-mono font-semibold text-sky-300">TDF + 3TC + DTG (50mg x 2 lần/ngày)</span> — Bổ sung thêm 1 viên DTG 50mg uống cách 12 giờ so với viên TLD trong suốt thời gian điều trị Rifampicin và tiếp tục thêm <strong>2 tuần sau khi ngừng Rifampicin</strong>.</li>
+              <li><strong class="text-white">Phác đồ thay thế:</strong> <span class="font-mono font-semibold text-slate-200">TDF + 3TC + EFV (600mg x 1 lần/ngày)</span> — Không cần chỉnh liều EFV.</li>
+              <li><strong class="text-white">Thời điểm khởi trị ARV:</strong> Bắt đầu ARV trong vòng <strong>2 tuần đầu</strong> sau khi khởi trị lao (với mọi mức CD4). Riêng <strong>lao màng não</strong> cần trì hoãn ARV <strong>4–8 tuần</strong> để giảm nguy cơ hội chứng phục hồi miễn dịch (IRIS) nặng đe dọa tính mạng.</li>
+            </ul>
+          </div>
+
+          <!-- Phụ nữ mang thai -->
+          <div class="rounded-xl border border-slate-800 bg-slate-950/60 p-3.5">
+            <h3 class="font-bold text-sky-300">C. Phụ nữ mang thai &amp; Phụ nữ trong độ tuổi sinh đẻ</h3>
+            <ul class="mt-2 list-disc space-y-1.5 pl-5">
+              <li>Khởi trị ARV ngay cho tất cả phụ nữ mang thai nhiễm HIV <strong class="text-white">không phụ thuộc tuổi thai và số lượng CD4</strong> để dự phòng lây truyền HIV từ mẹ sang con (PMTCT).</li>
+              <li><strong class="text-white">Phác đồ ưu tiên:</strong> <span class="font-mono font-semibold text-sky-300">TDF + 3TC + DTG (50mg x 1 lần/ngày)</span>. Theo QĐ 5968/QĐ-BYT, DTG là lựa chọn ưu tiên hàng đầu cho cả phụ nữ mang thai và phụ nữ độ tuổi sinh đẻ sau khi được tư vấn đầy đủ về lợi ích và nguy cơ.</li>
+              <li><strong class="text-white">Phác đồ thay thế:</strong> <span class="font-mono font-semibold text-slate-200">TDF + 3TC + EFV (400mg hoặc 600mg)</span>.</li>
+            </ul>
+          </div>
+
+          <!-- Suy thận & HBV -->
+          <div class="rounded-xl border border-slate-800 bg-slate-950/60 p-3.5">
+            <h3 class="font-bold text-sky-300">D. Suy thận &amp; Đồng nhiễm Viêm gan B (HBV)</h3>
+            <ul class="mt-2 list-disc space-y-1.5 pl-5">
+              <li><strong class="text-white">Suy thận (eGFR &lt; 50 ml/phút):</strong> Tránh dùng TDF; chuyển sang <span class="font-mono font-semibold text-sky-300">ABC + 3TC + DTG</span> và <strong class="text-amber-300">chỉnh liều 3TC</strong> theo mức lọc cầu thận:
+                <ul class="mt-1 list-disc space-y-1 pl-5 text-slate-300">
+                  <li><strong>eGFR 30 – 49 ml/phút:</strong> 3TC 150mg x 1 lần/ngày.</li>
+                  <li><strong>eGFR 15 – 29 ml/phút:</strong> 3TC 150mg ngày đầu, sau đó 100mg x 1 lần/ngày.</li>
+                  <li><strong>eGFR 5 – 14 ml/phút:</strong> 3TC 150mg ngày đầu, sau đó 50mg x 1 lần/ngày.</li>
+                  <li><strong>eGFR &lt; 5 ml/phút hoặc lọc máu:</strong> 3TC 50mg ngày đầu, sau đó 25mg x 1 lần/ngày (uống sau lọc máu).</li>
+                </ul>
+              </li>
+              <li><strong class="text-white">Đồng nhiễm HIV/HBV (HBsAg+):</strong> Bắt buộc dùng phác đồ có cả <strong class="text-white">TDF + 3TC (hoặc FTC)</strong> để điều trị đồng thời HBV. Nếu suy thận nặng bắt buộc ngừng TDF để chuyển sang <code class="text-sky-300">ABC + 3TC + DTG</code>, phải phối hợp thêm <strong class="text-amber-300">Entecavir</strong> (chỉnh liều theo eGFR) nhằm tránh bùng phát viêm gan B cấp nặng.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <!-- MỤC 3 -->
+      <article class="searchable-card rounded-2xl border border-slate-800 bg-slate-900/90 p-4 shadow-md sm:p-6">
+        <div class="mb-3 flex items-center gap-2.5">
+          <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-sky-500/15 text-xs font-extrabold text-sky-400">3</span>
+          <h2 class="text-base font-bold text-white sm:text-lg">Theo dõi đáp ứng điều trị &amp; Tác dụng phụ thường gặp</h2>
+        </div>
+
+        <div class="space-y-3 text-xs leading-relaxed text-slate-300 sm:text-sm">
+          <div>
+            <h3 class="mb-1.5 font-bold text-slate-100">Lịch tái khám &amp; Mốc xét nghiệm định kỳ:</h3>
+            <ul class="list-disc space-y-1.5 pl-5">
+              <li><strong class="text-white">Lịch tái khám lâm sàng:</strong> Tuần 2, Tháng 1, Tháng 2, Tháng 3 sau khởi trị; sau đó mỗi 3 tháng (hoặc cấp thuốc 3–6 tháng nếu người bệnh ổn định, tuân thủ tốt, tải lượng HIV &lt; 50 bản sao/ml).</li>
+              <li><strong class="text-white">Xét nghiệm Tải lượng HIV (Viral Load):</strong>
+                <ul class="mt-1 list-disc space-y-1 pl-5">
+                  <li><strong>Lần 1:</strong> Sau <strong>6 tháng</strong> điều trị ARV.</li>
+                  <li><strong>Lần 2:</strong> Sau <strong>12 tháng</strong> điều trị ARV, sau đó định kỳ mỗi <strong>12 tháng/lần</strong>.</li>
+                  <li><strong>Ngưỡng ức chế vi rút:</strong> &lt; 1.000 bản sao/ml.</li>
+                  <li><strong>Ngưỡng không phát hiện:</strong> <span class="font-semibold text-emerald-400">&lt; 50 bản sao/ml</span> — Đạt nguyên tắc <strong class="text-emerald-300">K=K (U=U)</strong>: Không phát hiện = Không lây truyền HIV qua đường tình dục.</li>
+                </ul>
+              </li>
+              <li><strong class="text-white">Xét nghiệm an toàn thuốc:</strong>
+                <ul class="mt-1 list-disc space-y-1 pl-5">
+                  <li><strong>Dùng TDF:</strong> Creatinin/eGFR mỗi 6–12 tháng (hoặc sớm hơn nếu có bệnh thận, đái tháo đường, tăng huyết áp).</li>
+                  <li><strong>Dùng AZT:</strong> Công thức máu (Hb) tại tuần 4, tuần 8, tuần 12 và mỗi 6 tháng.</li>
+                  <li><strong>Dùng LPV/r hoặc ATV/r:</strong> ALT/AST, lipid máu, đường huyết mỗi 6–12 tháng.</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+
+          <div class="rounded-xl border border-slate-800 bg-slate-950/60 p-3.5">
+            <h3 class="mb-1 font-bold text-slate-100">Tác dụng không mong muốn thường gặp:</h3>
+            <ul class="list-disc space-y-1 pl-5">
+              <li><strong class="text-white">DTG:</strong> Mất ngủ (khuyên uống buổi sáng), đau đầu, rối loạn tiêu hóa nhẹ trong vài tuần đầu, tăng cân.</li>
+              <li><strong class="text-white">TDF:</strong> Độc tính trên ống thận (tăng creatinin, hội chứng Fanconi), giảm mật độ xương.</li>
+              <li><strong class="text-white">EFV:</strong> Chóng mặt, ác mộng, rối loạn giấc ngủ/tâm thần kinh 2–4 tuần đầu, phát ban da, tăng men gan.</li>
+              <li><strong class="text-white">AZT:</strong> Thiếu máu, giảm bạch cầu trung tính, buồn nôn, đau cơ, loạn dưỡng mỡ.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <!-- MỤC 4 -->
+      <article class="searchable-card rounded-2xl border border-slate-800 bg-slate-900/90 p-4 shadow-md sm:p-6">
+        <div class="mb-3 flex items-center gap-2.5">
+          <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-sky-500/15 text-xs font-extrabold text-sky-400">4</span>
+          <h2 class="text-base font-bold text-white sm:text-lg">Tiêu chuẩn Thất bại điều trị &amp; Phác đồ Bậc 2, Bậc 3</h2>
+        </div>
+
+        <div class="space-y-3 text-xs leading-relaxed text-slate-300 sm:text-sm">
+          <div>
+            <h3 class="mb-1.5 font-bold text-rose-300">Tiêu chuẩn chẩn đoán thất bại điều trị (sau ít nhất 6 tháng dùng ARV):</h3>
+            <ol class="list-decimal space-y-1.5 pl-5">
+              <li><strong class="text-white">Thất bại về vi rút học (tiêu chuẩn quyết định):</strong> Tải lượng HIV <strong class="text-rose-300">&ge; 1.000 bản sao/ml</strong> ở 2 lần xét nghiệm liên tiếp cách nhau 3 tháng, trong đó người bệnh đã được tư vấn tăng cường tuân thủ điều trị tốt giữa 2 lần xét nghiệm.</li>
+              <li><strong class="text-white">Thất bại về miễn dịch:</strong> Số lượng CD4 giảm xuống bằng hoặc thấp hơn mức trước điều trị, hoặc giảm &gt; 50% so với đỉnh cao nhất, hoặc duy trì &lt; 100 tế bào/mm³ sau 12 tháng (cần khẳng định bằng tải lượng HIV trước khi đổi phác đồ).</li>
+              <li><strong class="text-white">Thất bại về lâm sàng:</strong> Xuất hiện mới hoặc tái phát các bệnh lý lâm sàng giai đoạn 4 (loại trừ hội chứng phục hồi miễn dịch IRIS).</li>
+            </ol>
+          </div>
+
+          <div class="rounded-xl border border-slate-800 bg-slate-950/60 p-3.5">
+            <h3 class="font-bold text-sky-300">Phác đồ Bậc 2 (QĐ 5968/QĐ-BYT):</h3>
+            <ul class="mt-2 list-disc space-y-1.5 pl-5">
+              <li><strong class="text-white">Nếu thất bại phác đồ bậc 1 có DTG (TDF + 3TC + DTG):</strong>
+                <br />Chuyển sang <span class="font-mono font-semibold text-sky-300">AZT + 3TC + LPV/r (400/100mg x 2 lần/ngày)</span> hoặc <span class="font-mono font-semibold text-sky-300">AZT + 3TC + ATV/r (300/100mg x 1 lần/ngày)</span>.
+                <br /><em class="text-slate-400">(Nếu chống chỉ định/không dung nạp AZT: dùng TDF + 3TC + LPV/r hoặc ATV/r).</em>
+              </li>
+              <li><strong class="text-white">Nếu thất bại phác đồ bậc 1 có NNRTI (TDF + 3TC + EFV):</strong>
+                <br />Ưu tiên chuyển sang <span class="font-mono font-semibold text-emerald-300">AZT + 3TC + DTG (50mg x 1 lần/ngày)</span>; hoặc thay thế bằng <span class="font-mono font-semibold text-slate-200">AZT + 3TC + LPV/r (hoặc ATV/r)</span>.
+              </li>
+              <li><strong class="text-amber-300">Lưu ý nhóm PI/r:</strong> LPV/r và ATV/r đều uống <strong>cùng thức ăn</strong>; ATV/r gây tăng bilirubin gián tiếp (vàng da lành tính) và chống chỉ định dùng chung với thuốc ức chế bơm proton (PPI) liều cao.</li>
+            </ul>
+          </div>
+
+          <div class="rounded-xl border border-slate-800 bg-slate-950/60 p-3.5">
+            <h3 class="font-bold text-amber-300">Phác đồ Bậc 3 (Khi thất bại phác đồ bậc 2):</h3>
+            <ul class="mt-2 list-disc space-y-1 pl-5">
+              <li><strong class="text-white">Phác đồ:</strong> <span class="font-mono font-semibold text-amber-300">DRV/r (600/100mg x 2 lần/ngày) + DTG (50mg x 2 lần/ngày) + 1–2 NRTI còn nhạy cảm</span> (dựa trên kết quả xét nghiệm kiểu gen kháng thuốc HIV).</li>
+              <li><strong class="text-white">Bắt buộc:</strong> Hội chẩn Hội đồng chuyên môn / chuyên gia điều trị HIV tuyến trên trước khi chỉ định.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <!-- MỤC 5: Bảng tổng hợp tra cứu nhanh -->
+      <article class="searchable-card rounded-2xl border border-slate-800 bg-slate-900/90 p-4 shadow-md sm:p-6">
+        <div class="mb-3 flex items-center gap-2.5">
+          <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-sky-500/15 text-xs font-extrabold text-sky-400">5</span>
+          <h2 class="text-base font-bold text-white sm:text-lg">Bảng tổng hợp tra cứu nhanh theo QĐ 5968/QĐ-BYT</h2>
+        </div>
+
+        <div class="overflow-x-auto rounded-xl border border-slate-800">
+          <table class="w-full min-w-[680px] border-collapse text-left text-xs sm:text-sm">
+            <thead>
+              <tr class="border-b border-slate-800 bg-slate-950 text-slate-200">
+                <th class="px-3.5 py-3 font-bold">Tình huống</th>
+                <th class="px-3.5 py-3 font-bold">Phác đồ ưu tiên</th>
+                <th class="px-3.5 py-3 font-bold">Phác đồ thay thế</th>
+                <th class="px-3.5 py-3 font-bold">Xét nghiệm &amp; Lưu ý chính</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-800 bg-slate-900/50 text-slate-300">
+              <tr class="hover:bg-slate-800/40">
+                <td class="px-3.5 py-3 font-semibold text-white">Khởi trị Bậc 1<br /><span class="text-xs font-normal text-slate-400">(Người lớn &ge; 30kg)</span></td>
+                <td class="px-3.5 py-3 font-mono font-semibold text-emerald-400">TDF + 3TC + DTG<br /><span class="font-sans text-xs font-normal text-slate-400">(1 viên TLD/ngày)</span></td>
+                <td class="px-3.5 py-3 font-mono text-xs text-slate-200">TDF + 3TC + EFV 400<br />ABC + 3TC + DTG<br />AZT + 3TC + DTG</td>
+                <td class="px-3.5 py-3 text-xs">CD4, VL, Creatinin/eGFR, ALT, HBsAg, test thai. DTG cách Al/Mg/Fe/Ca 2h trước hoặc 6h sau.</td>
+              </tr>
+              <tr class="hover:bg-slate-800/40">
+                <td class="px-3.5 py-3 font-semibold text-white">Đồng nhiễm Lao<br /><span class="text-xs font-normal text-slate-400">(Dùng Rifampicin)</span></td>
+                <td class="px-3.5 py-3 font-mono font-semibold text-sky-300">TDF + 3TC + DTG<br /><span class="font-sans text-xs font-normal text-amber-300">(DTG 50mg x 2 lần/ngày)</span></td>
+                <td class="px-3.5 py-3 font-mono text-xs text-slate-200">TDF + 3TC + EFV 600mg<br /><span class="font-sans text-slate-400">(1 lần/ngày)</span></td>
+                <td class="px-3.5 py-3 text-xs">Khởi trị ARV trong 2 tuần đầu điều trị lao (lao màng não trì hoãn 4–8 tuần). Tiếp tục DTG 2 lần/ngày thêm 2 tuần sau khi hết Rifampicin.</td>
+              </tr>
+              <tr class="hover:bg-slate-800/40">
+                <td class="px-3.5 py-3 font-semibold text-white">Phụ nữ mang thai / Sinh đẻ</td>
+                <td class="px-3.5 py-3 font-mono font-semibold text-emerald-400">TDF + 3TC + DTG<br /><span class="font-sans text-xs font-normal text-slate-400">(50mg x 1 lần/ngày)</span></td>
+                <td class="px-3.5 py-3 font-mono text-xs text-slate-200">TDF + 3TC + EFV<br /><span class="font-sans text-slate-400">(400mg hoặc 600mg)</span></td>
+                <td class="px-3.5 py-3 text-xs">Khởi trị ngay không phụ thuộc tuổi thai và CD4. Tư vấn đầy đủ cho phụ nữ độ tuổi sinh đẻ.</td>
+              </tr>
+              <tr class="hover:bg-slate-800/40">
+                <td class="px-3.5 py-3 font-semibold text-white">Suy thận<br /><span class="text-xs font-normal text-slate-400">(eGFR &lt; 50 ml/phút)</span></td>
+                <td class="px-3.5 py-3 font-mono font-semibold text-sky-300">ABC + 3TC + DTG</td>
+                <td class="px-3.5 py-3 font-mono text-xs text-slate-200">AZT + 3TC + DTG</td>
+                <td class="px-3.5 py-3 text-xs">Ngừng TDF; chỉnh liều 3TC theo eGFR. Nếu đồng nhiễm HBV (HBsAg+), phải thêm Entecavir chỉnh liều.</td>
+              </tr>
+              <tr class="hover:bg-slate-800/40">
+                <td class="px-3.5 py-3 font-semibold text-white">Thất bại Bậc 1<br /><span class="text-xs font-normal text-slate-400">(VL &ge; 1.000 x 2 lần)</span></td>
+                <td class="px-3.5 py-3 font-mono font-semibold text-amber-300">AZT + 3TC + LPV/r<br /><span class="font-sans text-xs font-normal text-slate-300">hoặc AZT + 3TC + ATV/r</span></td>
+                <td class="px-3.5 py-3 font-mono text-xs text-slate-200">AZT + 3TC + DTG<br /><span class="font-sans text-slate-400">(Nếu bậc 1 dùng EFV)</span></td>
+                <td class="px-3.5 py-3 text-xs">Tư vấn tuân thủ 3 tháng trước khi khẳng định thất bại. LPV/r và ATV/r uống cùng thức ăn.</td>
+              </tr>
+              <tr class="hover:bg-slate-800/40">
+                <td class="px-3.5 py-3 font-semibold text-white">Thất bại Bậc 2<br /><span class="text-xs font-normal text-slate-400">(Kháng đa thuốc)</span></td>
+                <td class="px-3.5 py-3 font-mono font-semibold text-rose-300">DRV/r + DTG + 1–2 NRTI</td>
+                <td class="px-3.5 py-3 text-xs text-slate-400">Theo kiểu gen kháng thuốc</td>
+                <td class="px-3.5 py-3 text-xs">DRV/r 600/100mg x 2 lần/ngày + DTG 50mg x 2 lần/ngày. Bắt buộc hội chẩn chuyên gia.</td>
+              </tr>
+              <tr class="hover:bg-slate-800/40">
+                <td class="px-3.5 py-3 font-semibold text-white">Dự phòng PEP<br /><span class="text-xs font-normal text-slate-400">(Sau phơi nhiễm &le; 72h)</span></td>
+                <td class="px-3.5 py-3 font-mono font-semibold text-emerald-400">TDF + 3TC + DTG<br /><span class="font-sans text-xs font-normal text-slate-400">(Uống đủ 28 ngày)</span></td>
+                <td class="px-3.5 py-3 font-mono text-xs text-slate-200">TDF + 3TC + LPV/r<br />hoặc TDF + 3TC + RAL</td>
+                <td class="px-3.5 py-3 text-xs">Dùng càng sớm càng tốt (tốt nhất 2–6h đầu, không quá 72h). XN HIV tại 0, 1 và 3 tháng.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+    </div>
+
+    <!-- Chân trang hướng dẫn chia sẻ link công khai -->
+    <footer class="mt-8 rounded-2xl border border-slate-800/80 bg-slate-900/50 p-4 text-center text-xs leading-relaxed text-slate-400">
+      <p class="font-semibold text-slate-300">Hướng dẫn xuất bản &amp; chia sẻ đường link công khai cho mọi người:</p>
+      <p class="mt-1">
+        Lưu file này dưới tên <code class="rounded bg-slate-800 px-1.5 py-0.5 text-sky-300">index.html</code> và tải lên <strong class="text-slate-200">GitHub Pages</strong>, <strong class="text-slate-200">Vercel</strong> hoặc <strong class="text-slate-200">Netlify Drop</strong> (kéo thả file miễn phí) — bạn sẽ nhận ngay một đường dẫn HTTPS công khai để bất kỳ ai có link đều mở được trên điện thoại &amp; máy tính mà không cần đăng nhập.
+      </p>
+    </footer>
+  </main>
+
+  <!-- Thông báo Toast nổi góc dưới -->
+  <div
+    id="toast"
+    role="status"
+    aria-live="polite"
+    class="pointer-events-none fixed bottom-5 left-1/2 z-50 -translate-x-1/2 translate-y-4 rounded-xl border border-emerald-500/40 bg-slate-900/95 px-4 py-2.5 text-xs font-semibold text-emerald-300 opacity-0 shadow-xl backdrop-blur transition-all duration-200 sm:text-sm"
+  >
+    Đã sao chép!
+  </div>
+
+  <script>
+    // Dữ liệu các tình huống tra cứu nhanh chuẩn QĐ 5968/QĐ-BYT
+    const SCENARIOS = {
+      bac1: {
+        badge: "Ưu tiên hàng đầu • Người lớn & ≥ 30kg",
+        title: "Khởi trị ARV Bậc 1 (QĐ 5968/QĐ-BYT)",
+        copyText:
+          "Phác đồ ARV bậc 1 (QĐ 5968/QĐ-BYT): TDF (300mg) + 3TC (300mg) + DTG (50mg) — 1 viên phối hợp (TLD) x 1 lần/ngày. Uống DTG cách thuốc kháng acid chứa Al/Mg, sắt, canxi ít nhất 2 giờ trước hoặc 6 giờ sau.",
+        html: `
+          <div class="rounded-lg border border-emerald-500/25 bg-emerald-500/10 p-3">
+            <p class="font-bold text-emerald-300">Phác đồ ưu tiên: TDF (300mg) + 3TC (300mg) + DTG (50mg)</p>
+            <p class="mt-1 text-slate-200">Liều dùng: <strong>1 viên phối hợp (TLD) x 1 lần/ngày</strong> (uống lúc đói hoặc no đều được).</p>
+            <p class="mt-1 text-xs text-amber-200"><strong>Lưu ý tương tác:</strong> Tránh uống cùng lúc với thuốc kháng acid chứa Al/Mg, sắt, canxi — uống DTG cách ít nhất <strong>2 giờ trước</strong> hoặc <strong>6 giờ sau</strong>.</p>
+          </div>
+          <div>
+            <p class="font-semibold text-white">Phác đồ thay thế:</p>
+            <ul class="mt-1 list-disc space-y-1 pl-5 text-slate-300">
+              <li><strong>TDF + 3TC + EFV 400mg:</strong> 1 viên/ngày, uống buổi tối trước khi ngủ lúc đói.</li>
+              <li><strong>ABC + 3TC + DTG:</strong> Nếu chống chỉ định TDF (suy thận eGFR &lt; 50 ml/phút hoặc loãng xương nặng).</li>
+              <li><strong>AZT + 3TC + DTG:</strong> Nếu chống chỉ định TDF và không sẵn có ABC.</li>
+            </ul>
+          </div>
+        `
+      },
+      lao: {
+        badge: "Tương tác Rifampicin • Chỉnh liều DTG",
+        title: "Đồng nhiễm Lao (TB/HIV) đang điều trị Rifampicin",
+        copyText:
+          "Phác đồ đồng nhiễm Lao có Rifampicin (QĐ 5968/QĐ-BYT): TDF + 3TC + DTG (50mg x 2 lần/ngày — tăng gấp đôi liều DTG mỗi 12 giờ trong suốt thời gian dùng Rifampicin và tiếp tục thêm 2 tuần sau khi ngừng Rifampicin). Thay thế: TDF + 3TC + EFV 600mg x 1 lần/ngày.",
+        html: `
+          <div class="rounded-lg border border-sky-500/30 bg-sky-500/10 p-3">
+            <p class="font-bold text-sky-300">Phác đồ ưu tiên: TDF + 3TC + DTG (50mg x 2 lần/ngày)</p>
+            <p class="mt-1 text-slate-200">Tăng gấp đôi liều <strong>DTG lên 50mg mỗi 12 giờ</strong> trong suốt thời gian dùng Rifampicin và tiếp tục thêm <strong>2 tuần sau khi ngừng Rifampicin</strong>.</p>
+          </div>
+          <ul class="list-disc space-y-1 pl-5 text-slate-300">
+            <li><strong class="text-white">Phác đồ thay thế:</strong> <strong>TDF + 3TC + EFV (600mg x 1 lần/ngày)</strong> — không cần chỉnh liều EFV.</li>
+            <li><strong class="text-white">Thời điểm khởi trị ARV:</strong> Bắt đầu ARV trong vòng <strong>2 tuần đầu</strong> sau khi khởi trị lao (với mọi mức CD4). Riêng <strong>lao màng não</strong> trì hoãn <strong>4–8 tuần</strong> để giảm nguy cơ IRIS nặng.</li>
+          </ul>
+        `
+      },
+      mang_thai: {
+        badge: "Dự phòng lây truyền mẹ - con (PMTCT)",
+        title: "Phụ nữ mang thai & Phụ nữ trong độ tuổi sinh đẻ",
+        copyText:
+          "Phác đồ ARV cho phụ nữ mang thai (QĐ 5968/QĐ-BYT): Khởi trị ngay không phụ thuộc tuổi thai và CD4. Ưu tiên: TDF + 3TC + DTG (50mg x 1 lần/ngày). Thay thế: TDF + 3TC + EFV (400mg hoặc 600mg).",
+        html: `
+          <div class="rounded-lg border border-emerald-500/25 bg-emerald-500/10 p-3">
+            <p class="font-bold text-emerald-300">Phác đồ ưu tiên: TDF + 3TC + DTG (50mg x 1 lần/ngày)</p>
+            <p class="mt-1 text-slate-200">Khởi trị ngay cho tất cả phụ nữ mang thai nhiễm HIV <strong>không phụ thuộc tuổi thai và số lượng CD4</strong>.</p>
+          </div>
+          <ul class="list-disc space-y-1 pl-5 text-slate-300">
+            <li>QĐ 5968/QĐ-BYT khuyến cáo <strong>DTG</strong> là lựa chọn ưu tiên cho cả phụ nữ mang thai và phụ nữ trong độ tuổi sinh đẻ sau khi được tư vấn đầy đủ.</li>
+            <li><strong class="text-white">Phác đồ thay thế:</strong> <strong>TDF + 3TC + EFV (400mg hoặc 600mg)</strong>.</li>
+          </ul>
+        `
+      },
+      than_hbv: {
+        badge: "Chỉnh liều eGFR & Kiểm soát HBV",
+        title: "Suy thận (eGFR < 50 ml/phút) & Đồng nhiễm Viêm gan B",
+        copyText:
+          "Suy thận (eGFR < 50 ml/phút): Ngừng TDF, chuyển ABC + 3TC + DTG (chỉnh liều 3TC: eGFR 30-49 uống 150mg/ngày; eGFR 15-29 uống 150mg ngày đầu sau đó 100mg/ngày; eGFR 5-14 uống 150mg ngày đầu sau đó 50mg/ngày). Nếu đồng nhiễm HBV (HBsAg+), bắt buộc phối hợp thêm Entecavir chỉnh liều theo eGFR.",
+        html: `
+          <ul class="list-disc space-y-1.5 pl-5 text-slate-300">
+            <li><strong class="text-white">Suy thận (eGFR &lt; 50 ml/phút):</strong> Tránh dùng TDF; chuyển sang <strong class="text-sky-300">ABC + 3TC + DTG</strong> và chỉnh liều <strong>3TC</strong>:
+              <br />• <strong>eGFR 30–49:</strong> 3TC 150mg/ngày.
+              <br />• <strong>eGFR 15–29:</strong> 3TC 150mg ngày đầu, sau đó 100mg/ngày.
+              <br />• <strong>eGFR 5–14:</strong> 3TC 150mg ngày đầu, sau đó 50mg/ngày.
+            </li>
+            <li><strong class="text-white">Đồng nhiễm HIV/HBV (HBsAg+):</strong> Bắt buộc có cả <strong>TDF + 3TC (hoặc FTC)</strong>. Nếu suy thận nặng bắt buộc ngừng TDF sang <code>ABC + 3TC + DTG</code>, phải bổ sung <strong class="text-amber-300">Entecavir (chỉnh liều theo eGFR)</strong> để kiểm soát HBV, tránh bùng phát viêm gan B cấp.</li>
+          </ul>
+        `
+      },
+      bac2: {
+        badge: "Khi thất bại vi rút học Bậc 1",
+        title: "Điều trị ARV Bậc 2 (QĐ 5968/QĐ-BYT)",
+        copyText:
+          "Phác đồ ARV bậc 2 (QĐ 5968/QĐ-BYT): Nếu thất bại bậc 1 có DTG -> AZT + 3TC + LPV/r (400/100mg x 2 lần/ngày) hoặc ATV/r (300/100mg x 1 lần/ngày). Nếu thất bại bậc 1 có EFV -> Ưu tiên AZT + 3TC + DTG (50mg x 1 lần/ngày).",
+        html: `
+          <ul class="list-disc space-y-1.5 pl-5 text-slate-300">
+            <li><strong class="text-white">Thất bại bậc 1 có DTG (TDF + 3TC + DTG):</strong> Chuyển sang <strong class="text-amber-300">AZT + 3TC + LPV/r (400/100mg x 2 lần/ngày)</strong> hoặc <strong class="text-amber-300">ATV/r (300/100mg x 1 lần/ngày)</strong>. <em>(Nếu không dùng được AZT: giữ TDF + 3TC + LPV/r hoặc ATV/r).</em></li>
+            <li><strong class="text-white">Thất bại bậc 1 có NNRTI (TDF + 3TC + EFV):</strong> Chuyển sang <strong class="text-emerald-300">AZT + 3TC + DTG (50mg x 1 lần/ngày)</strong> (ưu tiên) hoặc AZT + 3TC + LPV/r (hoặc ATV/r).</li>
+            <li><strong class="text-white">Lưu ý PI/r:</strong> LPV/r và ATV/r uống <strong>cùng thức ăn</strong>; ATV/r tránh dùng chung với PPI liều cao.</li>
+          </ul>
+        `
+      },
+      bac3: {
+        badge: "Hội chẩn chuyên gia tuyến trên",
+        title: "Điều trị ARV Bậc 3 (Khi thất bại phác đồ bậc 2)",
+        copyText:
+          "Phác đồ ARV bậc 3 (QĐ 5968/QĐ-BYT): DRV/r (600/100mg x 2 lần/ngày) + DTG (50mg x 2 lần/ngày) + 1–2 NRTI còn nhạy cảm (theo xét nghiệm kiểu gen kháng thuốc). Bắt buộc hội chẩn Hội đồng chuyên môn.",
+        html: `
+          <div class="rounded-lg border border-rose-500/30 bg-rose-500/10 p-3">
+            <p class="font-bold text-rose-300">Phác đồ: DRV/r (600/100mg x 2 lần/ngày) + DTG (50mg x 2 lần/ngày) + 1–2 NRTI còn nhạy cảm</p>
+            <p class="mt-1 text-slate-200">Lựa chọn NRTI dựa trên kết quả <strong>xét nghiệm kiểu gen kháng thuốc HIV</strong>.</p>
+          </div>
+          <p class="text-slate-300"><strong>Yêu cầu bắt buộc:</strong> Hội chẩn Hội đồng chuyên môn / chuyên gia tuyến trên trước khi chỉ định và theo dõi sát tương tác thuốc.</p>
+        `
+      },
+      pep: {
+        badge: "Xử trí cấp cứu trong 72 giờ",
+        title: "Dự phòng sau phơi nhiễm (PEP) & Giai đoạn cửa sổ",
+        copyText:
+          "Phác đồ PEP ưu tiên người lớn (QĐ 5968/QĐ-BYT): TDF + 3TC + DTG (1 viên/ngày x 28 ngày). Khởi trị càng sớm càng tốt (tốt nhất trong 2–6 giờ đầu, không quá 72 giờ sau phơi nhiễm). Theo dõi HIV tại 0, 1 và 3 tháng.",
+        html: `
+          <div class="rounded-lg border border-emerald-500/25 bg-emerald-500/10 p-3">
+            <p class="font-bold text-emerald-300">Phác đồ PEP ưu tiên: TDF + 3TC + DTG (1 viên/ngày x 28 ngày)</p>
+            <p class="mt-1 text-slate-200">Khởi trị càng sớm càng tốt, tốt nhất trong <strong>2–6 giờ đầu</strong> và <strong>không quá 72 giờ</strong> sau phơi nhiễm; uống liên tục đủ 28 ngày.</p>
+          </div>
+          <ul class="list-disc space-y-1 pl-5 text-slate-300">
+            <li><strong class="text-white">Xét nghiệm theo dõi PEP &amp; Giai đoạn cửa sổ:</strong> Làm xét nghiệm HIV tại thời điểm phơi nhiễm, sau <strong>1 tháng</strong> (test Ag/Ab thế hệ 4 sau 4–6 tuần) và khẳng định lại sau <strong>3 tháng (12 tuần)</strong>.</li>
+          </ul>
+        `
+      }
+    };
+
+    const scenarioBadge = document.getElementById("scenarioBadge");
+    const scenarioTitle = document.getElementById("scenarioTitle");
+    const scenarioContent = document.getElementById("scenarioContent");
+    const scenarioBtns = document.querySelectorAll(".scenario-btn");
+    const copyRegimenBtn = document.getElementById("copyRegimenBtn");
+    const copyRegimenText = document.getElementById("copyRegimenText");
+    const shareLinkBtn = document.getElementById("shareLinkBtn");
+    const shareLinkText = document.getElementById("shareLinkText");
+    const toast = document.getElementById("toast");
+
+    let activeKey = "bac1";
+    let toastTimer = null;
+
+    function showToast(message) {
+      toast.textContent = message;
+      toast.classList.remove("opacity-0", "translate-y-4");
+      toast.classList.add("opacity-100", "translate-y-0");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.remove("opacity-100", "translate-y-0");
+        toast.classList.add("opacity-0", "translate-y-4");
+      }, 2200);
+    }
+
+    function copyTextFallback(text) {
+      try {
+        const textarea = document.createElement("textarea");
+        textarea.value = text;
+        textarea.style.position = "fixed";
+        textarea.style.opacity = "0";
+        document.body.appendChild(textarea);
+        textarea.focus();
+        textarea.select();
+        const ok = document.execCommand("copy");
+        document.body.removeChild(textarea);
+        return ok;
+      } catch (err) {
+        return false;
+      }
+    }
+
+    function renderScenario(key) {
+      const item = SCENARIOS[key];
+      if (!item) return;
+      activeKey = key;
+      scenarioBadge.textContent = item.badge;
+      scenarioTitle.textContent = item.title;
+      scenarioContent.innerHTML = item.html;
+
+      scenarioBtns.forEach((btn) => {
+        const isSelected = btn.dataset.key === key;
+        btn.classList.toggle("bg-sky-500", isSelected);
+        btn.classList.toggle("border-sky-400", isSelected);
+        btn.classList.toggle("text-slate-950", isSelected);
+        btn.classList.toggle("font-bold", isSelected);
+
+        btn.classList.toggle("bg-slate-800/80", !isSelected);
+        btn.classList.toggle("border-slate-700", !isSelected);
+        btn.classList.toggle("text-slate-200", !isSelected);
+        btn.classList.toggle("font-medium", !isSelected);
+      });
+    }
+
+    scenarioBtns.forEach((btn) => {
+      btn.addEventListener("click", () => renderScenario(btn.dataset.key));
+    });
+
+    copyRegimenBtn.addEventListener("click", () => {
+      const text = SCENARIOS[activeKey].copyText;
+      if (copyTextFallback(text)) {
+        copyRegimenText.textContent = "Đã sao chép!";
+        showToast("Đã sao chép phác đồ vào bộ nhớ tạm");
+        setTimeout(() => {
+          copyRegimenText.textContent = "Sao chép phác đồ";
+        }, 1800);
+      }
+    });
+
+    shareLinkBtn.addEventListener("click", () => {
+      const url = window.location.href;
+      if (copyTextFallback(url)) {
+        shareLinkText.textContent = "Đã copy link";
+        showToast("Đã sao chép liên kết trang!");
+        setTimeout(() => {
+          shareLinkText.textContent = "Chia sẻ link";
+        }, 1800);
+      }
+    });
+
+    // Thanh tìm kiếm / lọc từ khóa trực tiếp
+    const searchInput = document.getElementById("searchInput");
+    const clearSearchBtn = document.getElementById("clearSearchBtn");
+    const searchStatus = document.getElementById("searchStatus");
+    const cards = document.querySelectorAll(".searchable-card");
+
+    function normalizeText(str) {
+      return str
+        .toLowerCase()
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "");
+    }
+
+    function filterCards() {
+      const rawQuery = searchInput.value.trim();
+      const query = normalizeText(rawQuery);
+      clearSearchBtn.classList.toggle("hidden", rawQuery.length === 0);
+
+      if (!query) {
+        cards.forEach((card) => card.classList.remove("hidden"));
+        searchStatus.classList.add("hidden");
+        return;
+      }
+
+      let visibleCount = 0;
+      cards.forEach((card) => {
+        const text = normalizeText(card.textContent);
+        const matched = text.includes(query);
+        card.classList.toggle("hidden", !matched);
+        if (matched) visibleCount++;
+      });
+
+      searchStatus.classList.remove("hidden");
+      searchStatus.textContent =
+        visibleCount > 0
+          ? `Tìm thấy ${visibleCount} mục phù hợp với từ khóa "${rawQuery}".`
+          : `Không tìm thấy mục nào khớp với "${rawQuery}". Hãy thử từ khóa khác (vd: DTG, TDF, Rifampicin, LPV/r, PEP).`;
+    }
+
+    searchInput.addEventListener("input", filterCards);
+    clearSearchBtn.addEventListener("click", () => {
+      searchInput.value = "";
+      filterCards();
+      searchInput.focus();
+    });
+
+    // Khởi tạo mặc định
+    renderScenario("bac1");
+  </script>
+</body>
+</html>
